@@ -1,0 +1,15 @@
+# Future Work #
+
+The program is in the process of being altered from its MVP to have more options, a cleaner UI, and an ability to automatically add games.
+
+New Features to add
+* Re-design UI
+ * Make the UI border-less with custom maximize/minimize/close buttons
+ * Create a gallery-like view for the game library
+ * Create a new theme to the UI instead of using the default .NET forms
+* Add search function to search library
+* Create separate form asking users to add games manually or automatically.
+ * When manually entered, prompt the user to input the name of the game
+* Develop custom game object to hold the game's coverart and game name.
+ * Add an option to upload custom coverart to the game
+ * Populate a side panel that appears when a game has been clicked, showing the game's information
