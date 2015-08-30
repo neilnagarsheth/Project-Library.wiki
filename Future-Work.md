@@ -6,6 +6,9 @@ New Features to add
 * Re-design UI
  * Make the UI border-less with custom maximize/minimize/close buttons
  * Create a gallery-like view for the game library
+  * Have a container for the gallery of games
+  * Create a search bar to find a game in library
+  * Add an "Add Game" button to add a game manually or automatically to the library
  * Create a new theme to the UI instead of using the default .NET forms
 * Add search function to search library
 * Create separate form asking users to add games manually or automatically.
