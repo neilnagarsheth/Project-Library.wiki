@@ -8,7 +8,7 @@ New Features to add
  * Create a gallery-like view for the game library
     * ~~Have a container for the gallery of games~~
     * Create a search bar to find a game in library
-    * Add a "remove from library option"
+    * Add a "remove from library option" in place of the size of the game
     * ~~Add an "Add Game" button to add a game manually or automatically to the library~~
  * Create a new theme to the UI instead of using the default .NET forms
 * Create separate form asking users to add games manually or automatically.
